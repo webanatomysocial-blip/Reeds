@@ -97,7 +97,7 @@ const AboutReeds = () => {
                             </p>
                         </div>
                     </div>
-                    <Link
+                    {/* <Link
                         href="/careers"
                         className="about-image-card about-recruitment-card"
                         aria-label="We Are Hiring - Join Us in Improving Rural Life! View Careers"
@@ -112,7 +112,7 @@ const AboutReeds = () => {
                             <span className="recruitment-badge-text">We're Hiring</span>
                             <span className="recruitment-badge-arrow">↗</span>
                         </div>
-                    </Link>
+                    </Link> */}
                 </div>
             </div>
         </section>

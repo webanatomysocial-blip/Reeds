@@ -77,7 +77,7 @@ export default function CareersPage() {
     <>
       <InnerBanner
         bgImage="/assets/Banner_Assets/Contact.webp"
-        bgPosition="top"
+        bgPosition="center"
         eyebrowText="Careers"
         title="Careers"
         desc="Join us in making a difference—your passion and skills can help transform lives and empower communities."

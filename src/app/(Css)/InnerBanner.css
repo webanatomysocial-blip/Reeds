@@ -1,11 +1,11 @@
 .inner-banner {
   position: relative;
   width: 100%;
-  min-height: 75vh;
+  min-height: 42vh;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   overflow: hidden;
-  padding: 60px 50px 60px 50px;
+  padding: 110px 50px 50px 50px;
 }
 
 .inner-banner-bg {
@@ -96,13 +96,13 @@
 
 @media (max-width: 992px) {
   .inner-banner {
-    min-height: 50vh;
+    min-height: 36vh;
   }
 }
 
 @media (max-width: 768px) {
   .inner-banner {
-    padding: 120px 20px 60px 20px;
+    padding: 100px 20px 40px 20px;
   }
   .inner-banner-content {
     flex-direction: column;

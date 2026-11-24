@@ -10,6 +10,14 @@ import "../(Css)/ForeignContributions.css";
 
 const contributionsData = [
   {
+    year: "2026-27",
+    amount: "27,433.00",
+    details: [
+      { donor: "CAF America", amount: "1,987.00", date: "27/09/2026" },
+      { donor: "CAF America", amount: "25,446.00", date: "26/10/2026" },
+    ],
+  },
+  {
     year: "2025-26",
     amount: "4,45,955.72",
     details: [
@@ -154,6 +162,7 @@ export default function ForeignContributionsPage() {
         eyebrowText=""
         title="Foreign Contributions"
         desc="A year-wise record of foreign contributions received by REEDS under FCRA."
+        bgPosition="center"
       />
 
       <section className="fc-table-section">

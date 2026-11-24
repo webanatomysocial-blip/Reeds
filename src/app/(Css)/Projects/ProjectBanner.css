@@ -4,10 +4,10 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  padding: 150px 50px 100px 50px;
+  padding: 110px 50px 50px 50px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   border-bottom: 1px solid #e0e0e0;
 }
 
@@ -102,9 +102,9 @@
 
 @media (max-width: 768px) {
   .project-banner-section {
-    padding: 120px 20px 60px 20px;
+    padding: 100px 20px 40px 20px;
   }
-  
+
   .project-banner-title {
     font-size: 36px;
   }
