@@ -1,0 +1,251 @@
+.section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #18261e;
+  background: #f8fbf6;
+  border-top: 5px solid #17633d;
+  border-bottom: 1px solid #d8e2d7;
+}
+
+.background {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(248, 251, 246, 0.96), rgba(248, 251, 246, 0.88)),
+    url("/assets/GivingTuesday/giving-tuesday-background.png") center 44% / cover;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.82fr) minmax(420px, 1.9fr) minmax(350px, 1fr);
+  align-items: stretch;
+  max-width: 1600px;
+  min-height: 174px;
+  margin: 0 auto;
+}
+
+.intro,
+.actions {
+  position: relative;
+  z-index: 1;
+  background: rgba(248, 251, 246, 0.88);
+  backdrop-filter: blur(4px);
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 24px 26px;
+  border-right: 1px solid rgba(23, 99, 61, 0.12);
+}
+
+.givingTuesdayLink {
+  flex: 0 0 142px;
+}
+
+.givingTuesdayLogo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.eventDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #17633d;
+}
+
+.eventDetails time {
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.eventDetails strong {
+  max-width: 190px;
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.marquee {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: givingTuesdayMarquee 64s linear infinite;
+  will-change: transform;
+}
+
+.section:hover .track,
+.section:focus-within .track {
+  animation-play-state: paused;
+}
+
+.messageGroup {
+  display: flex;
+  flex: none;
+  align-items: center;
+}
+
+.message {
+  position: relative;
+  flex: 0 0 410px;
+  width: 410px;
+  margin: 0;
+  padding: 28px 42px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+.message::after {
+  position: absolute;
+  top: 50%;
+  right: -4px;
+  color: #d89228;
+  content: "✦";
+  transform: translateY(-50%);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 26px;
+  border-left: 1px solid rgba(23, 99, 61, 0.12);
+}
+
+.actionHeading {
+  color: #17633d;
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.buttonRow {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #17633d;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.primaryButton {
+  color: #fff;
+  background: #17633d;
+}
+
+.secondaryButton {
+  color: #17633d;
+  background: #f3f8f1;
+}
+
+.primaryButton:hover,
+.secondaryButton:hover {
+  color: #fff;
+  background: #0f4f30;
+  transform: translateY(-1px);
+}
+
+.primaryButton:focus-visible,
+.secondaryButton:focus-visible,
+.givingTuesdayLink:focus-visible,
+.reedsLink:focus-visible,
+.attribution a:focus-visible {
+  border-radius: 4px;
+  outline: 3px solid #eda63a;
+  outline-offset: 3px;
+}
+
+.reedsLink {
+  display: block;
+  width: 126px;
+}
+
+.reedsLogo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.attribution {
+  margin: 0;
+  padding: 9px 20px 10px;
+  color: #647068;
+  background: rgba(255, 255, 255, 0.92);
+  font-size: 12px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.attribution a {
+  color: #17633d;
+  font-weight: 700;
+  text-underline-offset: 2px;
+}
+
+@keyframes givingTuesdayMarquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 1200px) {
+  .content { grid-template-columns: 1fr 1fr; }
+  .intro { border-right: 0; border-bottom: 1px solid rgba(23, 99, 61, 0.12); }
+  .marquee { grid-column: 1 / -1; grid-row: 2; min-height: 112px; }
+  .actions { grid-column: 2; grid-row: 1; border-bottom: 1px solid rgba(23, 99, 61, 0.12); border-left: 1px solid rgba(23, 99, 61, 0.12); }
+}
+
+@media (max-width: 700px) {
+  .content { display: flex; flex-direction: column; }
+  .intro { justify-content: center; gap: 18px; padding: 18px 20px; }
+  .givingTuesdayLink { flex-basis: 122px; }
+  .eventDetails time { font-size: 15px; }
+  .eventDetails strong { max-width: 175px; font-size: 18px; }
+  .marquee { order: 2; width: 100%; min-height: 118px; }
+  .track { animation-duration: 70s; }
+  .message { flex-basis: min(88vw, 360px); width: min(88vw, 360px); padding: 24px 30px; font-size: 15px; }
+  .actions { order: 3; width: 100%; padding: 18px 20px; border-top: 1px solid rgba(23, 99, 61, 0.12); border-bottom: 0; border-left: 0; }
+}
+
+@media (max-width: 430px) {
+  .givingTuesdayLink { flex-basis: 108px; }
+  .eventDetails strong { font-size: 17px; }
+  .buttonRow { width: 100%; flex-direction: column; }
+  .primaryButton, .secondaryButton { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; mask-image: none; }
+  .track { animation: none; }
+}

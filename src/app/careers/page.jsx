@@ -41,37 +41,6 @@ const roleRows = [
   },
 ];
 
-const hiringPositionsLeft = [
-  {
-    num: "01",
-    title: "Program Manager",
-    desc: "Programme development, implementation and coordination.",
-  },
-  {
-    num: "02",
-    title: "Executive – Finance",
-    desc: "Accounting, financial management and statutory compliance.",
-  },
-  {
-    num: "03",
-    title: "Research Assistant – Program Development",
-    desc: "Research, project proposals and programme development.",
-  },
-];
-
-const hiringPositionsRight = [
-  {
-    num: "04",
-    title: "Administrative Assistant",
-    desc: "Office administration, coordination and record management.",
-  },
-  {
-    num: "05",
-    title: "Social Media Intern",
-    desc: "Digital communications, content creation and social media engagement.",
-  },
-];
-
 export default function CareersPage() {
   return (
     <>
@@ -127,123 +96,24 @@ export default function CareersPage() {
           <h2 className="head-text">Positions</h2>
         </div>
 
-        {/* --- REEDS | WE ARE HIRING FEATURED SECTION --- */}
-        <div className="careers-hiring-card" id="we-are-hiring">
-          <div className="hiring-header-area">
-            <div className="hiring-eyebrow-wrap">
-              <span className="hiring-pulse-dot"></span>
-              <span className="hiring-eyebrow-text">REEDS | WE ARE HIRING</span>
-            </div>
-            <h3 className="hiring-title">Join Us in Improving Rural Life!</h3>
-            <p className="sub-para-text hiring-intro">
-              REEDS, a not-for-profit organisation working to improve rural livelihoods and empower communities, invites applications for the following positions:
-            </p>
+        <article className="careers-application-status" id="application-status">
+          <div className="careers-application-status-copy">
+            <h3>Thank you for your interest in the advertised positions.</h3>
+            <ul>
+              <li>The application deadline has now closed.</li>
+              <li>The review process is underway.</li>
+              <li>Shortlisted candidates will be contacted soon.</li>
+            </ul>
           </div>
-
-          <div className="hiring-positions-grid-2col">
-            <div className="hiring-positions-col">
-              {hiringPositionsLeft.map((pos) => (
-                <div className="hiring-position-item" key={pos.num}>
-                  <div className="hiring-pos-badge">{pos.num}</div>
-                  <div className="hiring-pos-details">
-                    <div className="hiring-pos-head">
-                      <h4 className="hiring-pos-title">{pos.title}</h4>
-                      <a
-                        href={`mailto:info@reeds.in?subject=Application%20for%20${encodeURIComponent(pos.title)}%20-%20REEDS`}
-                        className="hiring-pos-apply-link"
-                        title={`Apply for ${pos.title}`}
-                      >
-                        Apply ↗
-                      </a>
-                    </div>
-                    <p className="hiring-pos-desc">{pos.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="hiring-positions-col">
-              {hiringPositionsRight.map((pos) => (
-                <div className="hiring-position-item" key={pos.num}>
-                  <div className="hiring-pos-badge">{pos.num}</div>
-                  <div className="hiring-pos-details">
-                    <div className="hiring-pos-head">
-                      <h4 className="hiring-pos-title">{pos.title}</h4>
-                      <a
-                        href={`mailto:info@reeds.in?subject=Application%20for%20${encodeURIComponent(pos.title)}%20-%20REEDS`}
-                        className="hiring-pos-apply-link"
-                        title={`Apply for ${pos.title}`}
-                      >
-                        Apply ↗
-                      </a>
-                    </div>
-                    <p className="hiring-pos-desc">{pos.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="hiring-note-banner">
-            <span className="hiring-note-icon">✨</span>
-            <p className="hiring-note-text">
-              We welcome applications from motivated and confident individuals with relevant qualifications, skills and a genuine interest in contributing to rural development.
-            </p>
-          </div>
-
-          <div className="hiring-meta-grid">
-            <div className="hiring-meta-item">
-              <span className="hiring-meta-icon">📍</span>
-              <div className="hiring-meta-body">
-                <strong className="hiring-meta-label">Location</strong>
-                <p className="hiring-meta-desc">The positions are based in Hyderabad, with flexibility for some functions to be performed remotely.</p>
-              </div>
-            </div>
-            <div className="hiring-meta-item">
-              <span className="hiring-meta-icon">💼</span>
-              <div className="hiring-meta-body">
-                <strong className="hiring-meta-label">Compensation &amp; Culture</strong>
-                <p className="hiring-meta-desc">REEDS is an equal opportunity employer, offering competitive compensation in line with social sector norms, qualifications and experience.</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="hiring-apply-box">
-            <div className="hiring-apply-head">
-              <span className="hiring-apply-icon">✉️</span>
-              <div>
-                <h4 className="hiring-apply-title">How to Apply</h4>
-                <p className="hiring-apply-deadline">Application Deadline: <strong>15 November 2026</strong></p>
-              </div>
-            </div>
-            <p className="hiring-apply-instructions">
-              Interested candidates may email their CV, a brief cover letter highlighting relevant skills and experience, expected remuneration, and, where applicable, a portfolio of relevant work to{" "}
-              <a href="mailto:info@reeds.in?subject=Application%20for%20Position%20-%20REEDS" className="hiring-email-link">
-                info@reeds.in
-              </a>{" "}
-              by <strong>15 November 2026</strong>.
-            </p>
-            <p className="hiring-shortlist-note">
-              * Only shortlisted applicants will be contacted.
-            </p>
-            <div className="hiring-apply-actions">
-              <a
-                href="mailto:info@reeds.in?subject=Application%20for%20Position%20-%20REEDS"
-                style={{ textDecoration: "none" }}
-              >
-                <PillButton
-                  text="Email Application (info@reeds.in)"
-                  bg="#0b6b3b"
-                  color="#ffffff"
-                  arrowBg="#ffffff"
-                  arrowColor="#0b6b3b"
-                  hoverFillColor="#f5f5f5"
-                  hoverTextColor="#000000"
-                />
-              </a>
-            </div>
-          </div>
-        </div>
+          <Image
+            className="careers-application-status-image"
+            src="/assets/Careers_Assets/application-status.png"
+            alt="REEDS thanks applicants for their interest and announces that applications have closed, the review is underway, and shortlisted candidates will be contacted soon."
+            width={1122}
+            height={1402}
+            sizes="(max-width: 900px) calc(100vw - 40px), 720px"
+          />
+        </article>
 
         <div className="careers-row">
           <div className="careers-row-text">

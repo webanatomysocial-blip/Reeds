@@ -76,7 +76,7 @@ const Donate = () => {
                     </div>
 
                     <div className="donate-partner-logos">
-                        <a href="https://cafamerica.org/" target="_blank" rel="noopener noreferrer" className="donate-partner-logo">
+                        <a href="https://cafa.iphiview.com/cafa/GiveNow/DonorAdvisedGiftForm/tabid/618/dispatch/dag_id$459944_hash$ae141b1fa48ba60833b65cb2a20dd66c808cbb82" target="_blank" rel="noopener noreferrer" className="donate-partner-logo">
                             <Image src="/assets/Home_Assets/caf-america-1024x576.webp" alt="CAF America" fill style={{ objectFit: 'cover' }} />
                         </a>
                         <a href="https://myriadusa.org/" target="_blank" rel="noopener noreferrer" className="donate-partner-logo">

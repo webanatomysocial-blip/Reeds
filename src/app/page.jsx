@@ -15,11 +15,13 @@ import Transperancy from "./(Components)/(Home)/Transperancy";
 import Awards from "./(Components)/(Home)/Awards";
 import RecentBlogs from "./(Components)/(Home)/RecentBlogs";
 import Loop from "./(Components)/(Home)/Loop";
+import GivingTuesdayStrip from "./(Components)/(Home)/GivingTuesdayStrip";
 const Home = () => {
   return (
     <>
-      <HomeBanner />
+      <GivingTuesdayStrip />
       <TickerTape />
+      <HomeBanner />
       {/*
       <Headings
         eyebrowText="OUR IMPACT"
