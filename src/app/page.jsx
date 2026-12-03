@@ -20,7 +20,7 @@ const Home = () => {
   return (
     <>
       <GivingTuesdayStrip />
-      <TickerTape />
+      {/* <TickerTape /> */}
       <HomeBanner />
       {/*
       <Headings

@@ -334,30 +334,34 @@
   margin-top: 6px;
 }
 
-.careers-application-status {
-  display: flex;
-  justify-content: center;
-  margin: 40px 0 60px;
+.careers-application-status-media {
+  border-radius: 0;
 }
 
-.careers-application-status-copy {
+.careers-application-status-media img {
   position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 20px;
 }
 
-.careers-application-status-image {
-  display: block;
-  width: min(100%, 720px);
-  height: auto;
-  border-radius: 20px;
-  box-shadow: 0 16px 48px rgba(11, 107, 59, 0.1);
+@media (max-width: 900px) {
+  .careers-application-status-media img {
+    position: static;
+    transform: none;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.careers-application-status-list {
+  margin: 0;
+  padding-left: 20px;
 }
 
 .careers-row {
@@ -434,5 +438,18 @@
 
   .careers-row:last-child {
     padding: 60px 0 60px 0;
+  }
+}
+
+/* desktop: every image is exactly as tall as the text beside it */
+@media (min-width: 901px) {
+  .careers-intro,
+  .careers-row {
+    align-items: stretch;
+  }
+
+  .careers-intro-image,
+  .careers-row-image {
+    aspect-ratio: auto;
   }
 }

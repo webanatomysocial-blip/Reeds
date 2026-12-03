@@ -96,24 +96,37 @@ export default function CareersPage() {
           <h2 className="head-text">Positions</h2>
         </div>
 
-        <article className="careers-application-status" id="application-status">
-          <div className="careers-application-status-copy">
-            <h3>Thank you for your interest in the advertised positions.</h3>
-            <ul>
-              <li>The application deadline has now closed.</li>
-              <li>The review process is underway.</li>
-              <li>Shortlisted candidates will be contacted soon.</li>
+        <div className="careers-row careers-application-status scroll-anchor-60" id="application-status">
+          <div className="careers-row-text">
+            <h3 className="sub-head-text">Applications Closed</h3>
+            <p className="sub-para-text">
+              Thank you for your interest in joining REEDS. Applications for the
+              following positions are now closed, as the deadline (15 November
+              2026) has passed.
+            </p>
+            <ul className="sub-para-text careers-application-status-list">
+              <li>Program Manager</li>
+              <li>Executive – Finance</li>
+              <li>Research Assistant – Program Development</li>
+              <li>Administrative Assistant</li>
+              <li>Social Media Intern</li>
             </ul>
+            <p className="sub-para-text">
+              We sincerely appreciate your interest in contributing to rural
+              development and community empowerment. Thank you for your interest
+              in REEDS.
+            </p>
           </div>
-          <Image
-            className="careers-application-status-image"
-            src="/assets/Careers_Assets/application-status.png"
-            alt="REEDS thanks applicants for their interest and announces that applications have closed, the review is underway, and shortlisted candidates will be contacted soon."
-            width={1122}
-            height={1402}
-            sizes="(max-width: 900px) calc(100vw - 40px), 720px"
-          />
-        </article>
+          <div className="careers-row-image careers-application-status-media">
+            <Image
+              src="/assets/Careers_Assets/application-status.png"
+              alt="REEDS announcement that applications have closed"
+              width={1122}
+              height={1402}
+              sizes="(max-width: 900px) 80vw, 40vw"
+            />
+          </div>
+        </div>
 
         <div className="careers-row">
           <div className="careers-row-text">
